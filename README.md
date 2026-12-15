@@ -1,5 +1,8 @@
 # Update-the-Ultrasonic-sensor-value-in-Things Mate
 
+# NAME: ARUNRAJ. R
+# REG.NO : 212224110006
+
 # AIM:
 To upload the Ultrasonic sensor value in the Things mate using Arduino controller.
 
